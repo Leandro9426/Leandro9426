@@ -1,16 +1,20 @@
-## Hi there 👋
+### Olá, eu sou o Leandro 👋
 
-<!--
-**Leandro9426/Leandro9426** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profissional focado em **Governança, Riscos e Conformidade (GRC)**, **Privacidade de Dados (LGPD)** e **Segurança da Informação**, transformando requisitos regulatórios e frameworks de segurança em processos estruturados, auditáveis e orientados a risco.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛡️ Áreas de Foco & Frameworks
+- **Governança & Segurança:** ISO/IEC 27001, ISO/IEC 27002, NIST CSF, CIS Controls
+- **Privacidade & Proteção de Dados:** LGPD (Lei nº 13.709/2018), RIPD, Mapeamento de Fluxo de Dados (RoPA)
+- **Gestão de Riscos & Auditoria:** ISO 31000, Matriz de Riscos, Análise de Lacunas (*Gap Analysis*), Gestão de Riscos de Terceiros (TPRM)
+
+---
+
+### 📌 Projeto em Destaque
+- **[Portfólio GRC, Privacidade & Segurança](https://github.com/Leandro9426/portfolio-grc-privacidade-sec)** — Estruturas práticas, políticas, avaliações de risco e controles aplicados a GRC e proteção de dados.
+
+---
+
+### 📫 Contato
+- **LinkedIn:** [https://www.linkedin.com/in/leandrojucio/](https://www.linkedin.com/)
