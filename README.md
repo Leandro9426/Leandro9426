@@ -13,6 +13,7 @@ Profissional focado em **Governança, Riscos e Conformidade (GRC)**, **Privacida
 
 ### 📌 Projeto em Destaque
 - **[Portfólio GRC, Privacidade & Segurança](https://github.com/Leandro9426/portfolio-grc-privacidade-sec)** — Estruturas práticas, políticas, avaliações de risco e controles aplicados a GRC e proteção de dados.
+- **[Incident Response Plan & Operational Playbooks](https://github.com/Leandro9426/incident-response-playbooks)** — Plano de resposta a incidentes (NIST SP 800-61 / ISO 27035), playbooks operacionais e fluxo regulatório LGPD/ANPD.
 
 ---
 
